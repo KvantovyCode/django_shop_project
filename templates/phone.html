@@ -1,0 +1,7 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>{{ phone.name }}</h1>
+<p>Цена: {{ phone.price }}</p>
+<img src="{{ phone.image|safe }}" alt="{{ phone.name }}">
+{% endblock %}
